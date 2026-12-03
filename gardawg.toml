@@ -15,6 +15,6 @@ paths = ["src"]
 
 [[link.payload_checks]]
 name = "telemetry_frame"
-bytes = 200
+bytes = 40
 hz = 0.1
 require_single_mtu = true
