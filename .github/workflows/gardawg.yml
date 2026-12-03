@@ -1,0 +1,16 @@
+name: gardawg
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Gardawg (free open-source build)
+        run: |
+          curl -fsSL -o gardawg https://github.com/Oceans-Niagara/gardawg/releases/latest/download/gardawg-linux-x86_64
+          chmod +x gardawg
+      - name: Gardawg check
+        run: ./gardawg check --format text

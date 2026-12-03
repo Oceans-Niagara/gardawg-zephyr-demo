@@ -1,0 +1,20 @@
+[project]
+name = "gardawg-zephyr-demo"
+profile = "embedded"
+fail_on = "error"
+
+[ast]
+enabled = true
+
+[link]
+enabled = true
+profile = "lora-sf12"
+assumed_hz = 0.1
+fail_on = "high"
+paths = ["src"]
+
+[[link.payload_checks]]
+name = "telemetry_frame"
+bytes = 200
+hz = 0.1
+require_single_mtu = true
