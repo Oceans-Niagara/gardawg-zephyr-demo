@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v6
       - name: Install Gardawg (free open-source build)
         run: |
-          curl -fsSL -o gardawg https://github.com/Oceans-Niagara/gardawg/releases/latest/download/gardawg-linux-x86_64
+          curl -fsSL -o gardawg https://github.com/Oceans-Niagara/gardawg/releases/download/v0.5.0/gardawg-linux-x86_64
           chmod +x gardawg
       - name: Gardawg check
         run: ./gardawg check --format text
