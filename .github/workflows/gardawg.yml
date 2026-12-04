@@ -7,7 +7,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Install Gardawg (free open-source build)
         run: |
           curl -fsSL -o gardawg https://github.com/Oceans-Niagara/gardawg/releases/latest/download/gardawg-linux-x86_64
